@@ -1,0 +1,230 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "urn:catalog:puertos-es-ocean-forecast",
+      "@type": "dcat:Catalog",
+      "dct:title": {
+        "@value": "Catálogo de datos oceanográficos de Puertos del Estado",
+        "@language": "es"
+      },
+      "dct:description": {
+        "@value": "Catálogo de predicciones y datasets oceanográficos descritos conforme a DCAT-AP 3.0.1.",
+        "@language": "es"
+      },
+      "dct:publisher": {
+        "@id": "urn:org:puertos-del-estado"
+      },
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/SPA"
+        }
+      ],
+      "foaf:homepage": {
+        "@id": "https://www.puertos.es"
+      },
+      "dcat:themeTaxonomy": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/data-theme"
+        }
+      ],
+      "dcat:dataset": [
+        {
+          "@id": "urn:dataset:fc-lastcycle-daily-mahon"
+        }
+      ],
+      "dcat:record": [
+        {
+          "@id": "urn:record:fc-lastcycle-daily-mahon"
+        }
+      ]
+    },
+    {
+      "@id": "urn:org:puertos-del-estado",
+      "@type": "foaf:Agent",
+      "foaf:name": {
+        "@value": "Puertos del Estado",
+        "@language": "es"
+      },
+      "foaf:homepage": {
+        "@id": "https://www.puertos.es"
+      }
+    },
+    {
+      "@id": "urn:dataset:fc-lastcycle-daily-mahon#checksum-sha256",
+      "@type": "spdx:Checksum",
+      "spdx:algorithm": {
+        "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+      },
+      "spdx:checksumValue": {
+        "@value": "ee12e60226e96eac61fc6edc9579a39a4fcf935008b191a149d68ea3c05c3bb7"
+      }
+    },
+    {
+      "@id": "urn:dataset:fc-lastcycle-daily-mahon",
+      "@type": "dcat:Dataset",
+      "dct:conformsTo": [
+        {
+          "@id": "https://cfconventions.org/Data/cf-conventions/cf-conventions-1.6/cf-conventions.html"
+        }
+      ],
+      "dcat:distribution": [
+        {
+          "@id": "urn:distribution:fc-lastcycle-daily-mahon:netcdf"
+        }
+      ],
+      "dct:identifier": "FC-lastcycle-daily-Maó:Mahón.nc",
+      "dct:title": {
+        "@value": "Snapshot NetCDF de modelo costero de Puertos del Estado — Maó/Mahón",
+        "@language": "es"
+      },
+      "dct:description": {
+        "@value": "Predicción oceanográfica diaria de Puertos del Estado para Maó/Mahón en formato NC y 9 campos incluyendo longitude, latitude, u, time, depth, salinity, entre otros.",
+        "@language": "es"
+      },
+      "dct:spatial": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/country/ESP"
+        }
+      ],
+      "dcat:keyword": [
+        {
+          "@value": "NetCDF",
+          "@language": "es"
+        },
+        {
+          "@value": "oceanografía",
+          "@language": "es"
+        },
+        {
+          "@value": "temperatura",
+          "@language": "es"
+        },
+        {
+          "@value": "salinidad",
+          "@language": "es"
+        },
+        {
+          "@value": "nivel del mar",
+          "@language": "es"
+        },
+        {
+          "@value": "Puertos del Estado",
+          "@language": "es"
+        },
+        {
+          "@value": "predicción diaria",
+          "@language": "es"
+        }
+      ],
+      "dcat:landingPage": [
+        {
+          "@id": "https://example.org/datasets/fc-lastcycle-daily-mahon"
+        }
+      ],
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/SPA"
+        }
+      ],
+      "dct:modified": {
+        "@value": "2026-05-31T08:08:36.722222+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:publisher": {
+        "@id": "urn:org:puertos-del-estado"
+      },
+      "dct:issued": {
+        "@value": "2026-05-31T08:08:36.722222+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dcat:theme": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/data-theme/ENVI"
+        }
+      ],
+      "dct:type": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/dataset-type/DATASET"
+        }
+      ]
+    },
+    {
+      "@id": "urn:distribution:fc-lastcycle-daily-mahon:netcdf",
+      "@type": "dcat:Distribution",
+      "dcat:accessURL": {
+        "@id": "https://example.org/datasets/fc-lastcycle-daily-mahon"
+      },
+      "dcat:byteSize": 389241,
+      "spdx:checksum": {
+        "@id": "urn:dataset:fc-lastcycle-daily-mahon#checksum-sha256"
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://cfconventions.org/Data/cf-conventions/cf-conventions-1.6/cf-conventions.html"
+        }
+      ],
+      "dct:title": {
+        "@value": "FC-lastcycle-daily-Maó:Mahón.nc"
+      },
+      "dct:description": {
+        "@value": "Distribución en formato NC con 389241 bytes.",
+        "@language": "es"
+      },
+      "dcat:downloadURL": [
+        {
+          "@id": "https://example.org/datasets/fc-lastcycle-daily-mahon"
+        }
+      ],
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/NETCDF"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/x-netcdf"
+      },
+      "dct:issued": {
+        "@value": "2026-05-31T08:08:36.722222+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:modified": {
+        "@value": "2026-05-31T08:08:36.722222+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/SPA"
+        }
+      ]
+    },
+    {
+      "@id": "urn:record:fc-lastcycle-daily-mahon",
+      "@type": "dcat:CatalogRecord",
+      "foaf:primaryTopic": {
+        "@id": "urn:dataset:fc-lastcycle-daily-mahon"
+      },
+      "dct:title": {
+        "@value": "Registro DCAT-AP del dataset Snapshot NetCDF de modelo costero de Puertos del Estado — Maó/Mahón",
+        "@language": "es"
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://semiceu.github.io/DCAT-AP/releases/3.0.1/"
+        }
+      ],
+      "dct:issued": {
+        "@value": "2026-05-31T08:08:36.722222+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:modified": {
+        "@value": "2026-05-31T08:08:36.722222+00:00",
+        "@type": "xsd:dateTime"
+      }
+    }
+  ]
+}

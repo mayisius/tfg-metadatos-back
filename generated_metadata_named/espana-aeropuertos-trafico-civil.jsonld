@@ -1,0 +1,260 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "urn:catalog:ign-ane",
+      "@type": "dcat:Catalog",
+      "dct:title": {
+        "@value": "Catálogo de mapas temáticos ANE - Instituto Geográfico Nacional",
+        "@language": "es"
+      },
+      "dct:description": {
+        "@value": "Catálogo de productos cartográficos temáticos del Atlas Nacional de España publicados por el Instituto Geográfico Nacional conforme a DCAT-AP 3.0.1.",
+        "@language": "es"
+      },
+      "dct:publisher": {
+        "@id": "urn:org:ign"
+      },
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/SPA"
+        }
+      ],
+      "foaf:homepage": {
+        "@id": "https://www.ign.es"
+      },
+      "dcat:themeTaxonomy": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/data-theme"
+        }
+      ],
+      "dcat:dataset": [
+        {
+          "@id": "urn:dataset:espana-aeropuertos-trafico-civil-2016"
+        }
+      ],
+      "dcat:record": [
+        {
+          "@id": "urn:record:espana-aeropuertos-trafico-civil-2016"
+        }
+      ]
+    },
+    {
+      "@id": "urn:org:ign",
+      "@type": "foaf:Agent",
+      "foaf:name": {
+        "@value": "Instituto Geográfico Nacional (IGN)",
+        "@language": "es"
+      },
+      "foaf:homepage": {
+        "@id": "https://www.ign.es"
+      }
+    },
+    {
+      "@id": "urn:dataset:espana-aeropuertos-trafico-civil-2016#checksum-sha256",
+      "@type": "spdx:Checksum",
+      "spdx:algorithm": {
+        "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+      },
+      "spdx:checksumValue": {
+        "@value": "211f2d1a1f36f422b68ddc3f8586e2191cd04d65a3fcd98337976ae6e0860a92"
+      }
+    },
+    {
+      "@id": "urn:dataset:espana-aeropuertos-trafico-civil-2016",
+      "@type": "dcat:Dataset",
+      "dct:conformsTo": [
+        {
+          "@id": "http://www.opengis.net/def/crs/EPSG/0/4258"
+        }
+      ],
+      "dcat:distribution": [
+        {
+          "@id": "urn:distribution:aeropuertos-ane-2016-zip"
+        }
+      ],
+      "dct:identifier": "espana-aeropuertos-trafico-civil-2016.zip",
+      "dct:title": {
+        "@value": "España. Aeropuertos abiertos al tráfico civil. 2016",
+        "@language": "es"
+      },
+      "dct:description": {
+        "@value": "Dataset cartográfico publicado por el Instituto Geográfico Nacional en formato ZIP con 46 registros y 8 campos incluyendo objectid, v_lpista, rotulo, t_pista, id_iata, v_admin, entre otros.",
+        "@language": "es"
+      },
+      "dct:spatial": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/country/ESP"
+        },
+        {
+          "@id": "urn:dataset:espana-aeropuertos-trafico-civil-2016#location"
+        }
+      ],
+      "dcat:keyword": [
+        {
+          "@value": "Shapefile",
+          "@language": "es"
+        },
+        {
+          "@value": "geoespacial",
+          "@language": "es"
+        },
+        {
+          "@value": "aeropuertos",
+          "@language": "es"
+        },
+        {
+          "@value": "tráfico civil",
+          "@language": "es"
+        },
+        {
+          "@value": "IGN",
+          "@language": "es"
+        },
+        {
+          "@value": "cartografía",
+          "@language": "es"
+        },
+        {
+          "@value": "transporte aéreo",
+          "@language": "es"
+        },
+        {
+          "@value": "Atlas Nacional de España",
+          "@language": "es"
+        }
+      ],
+      "dcat:landingPage": [
+        {
+          "@id": "https://example.org/datasets/espana-aeropuertos-trafico-civil-2016"
+        }
+      ],
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/SPA"
+        }
+      ],
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dct:modified": {
+        "@value": "2026-05-31T08:08:35.201195+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:publisher": {
+        "@id": "urn:org:ign"
+      },
+      "dct:issued": {
+        "@value": "2026-05-31T08:08:35.201195+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:source": {
+        "@id": "https://www.ign.es"
+      },
+      "dcat:theme": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/data-theme/TRAN"
+        }
+      ],
+      "dct:type": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/dataset-type/DATASET"
+        }
+      ]
+    },
+    {
+      "@id": "urn:distribution:aeropuertos-ane-2016-zip",
+      "@type": "dcat:Distribution",
+      "dcat:accessURL": {
+        "@id": "https://example.org/datasets/espana-aeropuertos-trafico-civil-2016"
+      },
+      "dcat:byteSize": 6699,
+      "spdx:checksum": {
+        "@id": "urn:dataset:espana-aeropuertos-trafico-civil-2016#checksum-sha256"
+      },
+      "dcat:compressFormat": {
+        "@id": "https://www.iana.org/assignments/media-types/application/zip"
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "http://www.opengis.net/def/crs/EPSG/0/4258"
+        }
+      ],
+      "dct:title": {
+        "@value": "espana-aeropuertos-trafico-civil-2016.zip"
+      },
+      "dct:description": {
+        "@value": "Distribución en formato ZIP con 6699 bytes y 46 registros.",
+        "@language": "es"
+      },
+      "dcat:downloadURL": [
+        {
+          "@id": "https://example.org/datasets/espana-aeropuertos-trafico-civil-2016"
+        }
+      ],
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/ZIP"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/zip"
+      },
+      "dct:issued": {
+        "@value": "2026-05-31T08:08:35.201195+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:modified": {
+        "@value": "2026-05-31T08:08:35.201195+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/SPA"
+        }
+      ],
+      "dcat:packageFormat": {
+        "@id": "https://www.iana.org/assignments/media-types/application/zip"
+      }
+    },
+    {
+      "@id": "urn:dataset:espana-aeropuertos-trafico-civil-2016#location",
+      "@type": "dct:Location",
+      "dcat:bbox": {
+        "@value": "POLYGON((-8.627499999999998 35.27972222300002, 4.218611110999973 35.27972222300002, 4.218611110999973 43.56361111199999, -8.627499999999998 43.56361111199999, -8.627499999999998 35.27972222300002))",
+        "@type": "http://www.opengis.net/ont/geosparql#wktLiteral"
+      }
+    },
+    {
+      "@id": "urn:record:espana-aeropuertos-trafico-civil-2016",
+      "@type": "dcat:CatalogRecord",
+      "foaf:primaryTopic": {
+        "@id": "urn:dataset:espana-aeropuertos-trafico-civil-2016"
+      },
+      "dct:title": {
+        "@value": "Registro DCAT-AP del dataset España. Aeropuertos abiertos al tráfico civil. 2016",
+        "@language": "es"
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://semiceu.github.io/DCAT-AP/releases/3.0.1/"
+        }
+      ],
+      "dct:issued": {
+        "@value": "2026-05-31T08:08:35.201195+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:modified": {
+        "@value": "2026-05-31T08:08:35.201195+00:00",
+        "@type": "xsd:dateTime"
+      }
+    }
+  ]
+}

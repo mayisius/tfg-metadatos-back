@@ -1,0 +1,231 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "urn:catalog:aemet-opendata",
+      "@type": "dcat:Catalog",
+      "dct:title": {
+        "@value": "Catálogo AEMET OpenData",
+        "@language": "es"
+      },
+      "dct:description": {
+        "@value": "Catálogo de recursos meteorológicos de AEMET OpenData descritos conforme a DCAT-AP 3.0.1.",
+        "@language": "es"
+      },
+      "dct:publisher": {
+        "@id": "urn:org:aemet"
+      },
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/SPA"
+        }
+      ],
+      "foaf:homepage": {
+        "@id": "https://www.aemet.es"
+      },
+      "dcat:themeTaxonomy": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/data-theme"
+        }
+      ],
+      "dcat:dataset": [
+        {
+          "@id": "urn:dataset:aemet-valores-climatologicos-diarios-estacion"
+        }
+      ],
+      "dcat:record": [
+        {
+          "@id": "urn:record:aemet-valores-climatologicos-diarios-estacion"
+        }
+      ]
+    },
+    {
+      "@id": "urn:org:aemet",
+      "@type": "foaf:Agent",
+      "foaf:name": {
+        "@value": "Agencia Estatal de Meteorología (AEMET)",
+        "@language": "es"
+      },
+      "foaf:homepage": {
+        "@id": "https://www.aemet.es"
+      }
+    },
+    {
+      "@id": "urn:dataset:aemet-valores-climatologicos-diarios-estacion#checksum-sha256",
+      "@type": "spdx:Checksum",
+      "spdx:algorithm": {
+        "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+      },
+      "spdx:checksumValue": {
+        "@value": "3d3f4bdab16ec0b9627f068ef416dced3e1ec576885e242ce1842f11eb7f07f8"
+      }
+    },
+    {
+      "@id": "urn:dataset:aemet-valores-climatologicos-diarios-estacion",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": [
+        {
+          "@id": "urn:distribution:aemet-valores-climatologicos-diarios-estacion:json-api"
+        }
+      ],
+      "dct:identifier": "aemet-historical-daily-climatology-station.json",
+      "dct:title": {
+        "@value": "Datos climatológicos diarios históricos por estación de AEMET",
+        "@language": "es"
+      },
+      "dct:description": {
+        "@value": "Dataset climatológico de AEMET con información por estación meteorológica en formato JSON con 3 registros y 25 campos incluyendo fecha, indicativo, nombre, provincia, altitud, tmed, entre otros para el periodo 2024-11-06T00:00:00 a 2024-11-08T00:00:00.",
+        "@language": "es"
+      },
+      "dct:accrualPeriodicity": {
+        "@id": "http://publications.europa.eu/resource/authority/frequency/DAILY"
+      },
+      "dct:spatial": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/country/ESP"
+        }
+      ],
+      "dcat:keyword": [
+        {
+          "@value": "AEMET",
+          "@language": "es"
+        },
+        {
+          "@value": "meteorología",
+          "@language": "es"
+        },
+        {
+          "@value": "climatología",
+          "@language": "es"
+        },
+        {
+          "@value": "estaciones meteorológicas",
+          "@language": "es"
+        },
+        {
+          "@value": "observación diaria",
+          "@language": "es"
+        }
+      ],
+      "dcat:landingPage": [
+        {
+          "@id": "https://example.org/datasets/aemet-historical-daily-climatology-station"
+        }
+      ],
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/SPA"
+        }
+      ],
+      "dct:modified": {
+        "@value": "2026-05-31T08:08:35.156484+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:publisher": {
+        "@id": "urn:org:aemet"
+      },
+      "dct:issued": {
+        "@value": "2026-05-31T08:08:35.156484+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:source": {
+        "@id": "https://www.aemet.es"
+      },
+      "dct:temporal": [
+        {
+          "@type": "dct:PeriodOfTime",
+          "dcat:startDate": {
+            "@value": "2024-11-06T00:00:00",
+            "@type": "xsd:dateTime"
+          },
+          "dcat:endDate": {
+            "@value": "2024-11-08T00:00:00",
+            "@type": "xsd:dateTime"
+          }
+        }
+      ],
+      "dcat:theme": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/data-theme/ENVI"
+        }
+      ],
+      "dct:type": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/dataset-type/DATASET"
+        }
+      ]
+    },
+    {
+      "@id": "urn:distribution:aemet-valores-climatologicos-diarios-estacion:json-api",
+      "@type": "dcat:Distribution",
+      "dcat:accessURL": {
+        "@id": "https://example.org/datasets/aemet-historical-daily-climatology-station"
+      },
+      "dcat:byteSize": 1693,
+      "spdx:checksum": {
+        "@id": "urn:dataset:aemet-valores-climatologicos-diarios-estacion#checksum-sha256"
+      },
+      "dct:title": {
+        "@value": "aemet-historical-daily-climatology-station.json"
+      },
+      "dct:description": {
+        "@value": "Distribución en formato JSON con 1693 bytes y 3 registros.",
+        "@language": "es"
+      },
+      "dcat:downloadURL": [
+        {
+          "@id": "https://example.org/datasets/aemet-historical-daily-climatology-station"
+        }
+      ],
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/JSON"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/json"
+      },
+      "dct:issued": {
+        "@value": "2026-05-31T08:08:35.156484+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:modified": {
+        "@value": "2026-05-31T08:08:35.156484+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/SPA"
+        }
+      ]
+    },
+    {
+      "@id": "urn:record:aemet-valores-climatologicos-diarios-estacion",
+      "@type": "dcat:CatalogRecord",
+      "foaf:primaryTopic": {
+        "@id": "urn:dataset:aemet-valores-climatologicos-diarios-estacion"
+      },
+      "dct:title": {
+        "@value": "Registro DCAT-AP del dataset Datos climatológicos diarios históricos por estación de AEMET",
+        "@language": "es"
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://semiceu.github.io/DCAT-AP/releases/3.0.1/"
+        }
+      ],
+      "dct:issued": {
+        "@value": "2026-05-31T08:08:35.156484+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:modified": {
+        "@value": "2026-05-31T08:08:35.156484+00:00",
+        "@type": "xsd:dateTime"
+      }
+    }
+  ]
+}

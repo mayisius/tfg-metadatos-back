@@ -1,0 +1,225 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "urn:catalog:nap-transportes",
+      "@type": "dcat:Catalog",
+      "dct:title": {
+        "@value": "Catálogo NAP Transporte",
+        "@language": "es"
+      },
+      "dct:description": {
+        "@value": "Catálogo nacional de puntos de acceso y datasets de transporte descritos conforme a DCAT-AP 3.0.1.",
+        "@language": "es"
+      },
+      "dct:publisher": {
+        "@id": "urn:org:aecfa"
+      },
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/SPA"
+        }
+      ],
+      "foaf:homepage": {
+        "@id": "https://nap.mitma.es"
+      },
+      "dcat:themeTaxonomy": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/data-theme"
+        }
+      ],
+      "dcat:dataset": [
+        {
+          "@id": "urn:dataset:aecfa-slots"
+        }
+      ],
+      "dcat:record": [
+        {
+          "@id": "urn:record:aecfa-slots"
+        }
+      ]
+    },
+    {
+      "@id": "urn:org:aecfa",
+      "@type": "foaf:Agent",
+      "foaf:name": {
+        "@value": "AECFA",
+        "@language": "es"
+      },
+      "foaf:homepage": {
+        "@id": "https://www.aecfa.es"
+      }
+    },
+    {
+      "@id": "urn:dataset:aecfa-slots#checksum-sha256",
+      "@type": "spdx:Checksum",
+      "spdx:algorithm": {
+        "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+      },
+      "spdx:checksumValue": {
+        "@value": "b6c1f59aec0fe5089f3f0b1bdb14a3b57e590d76583a640fdba42adff4f2b6a4"
+      }
+    },
+    {
+      "@id": "urn:dataset:aecfa-slots",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": [
+        {
+          "@id": "urn:dataset:aecfa-slots#distribution"
+        }
+      ],
+      "dct:identifier": "aecfa-slots-nap.txt",
+      "dct:title": {
+        "@value": "AECFA slots — dataset NAP y snapshot TXT",
+        "@language": "es"
+      },
+      "dct:description": {
+        "@value": "Dataset de transporte aéreo y operación aeroportuaria publicado para el NAP de transportes en formato TXT con 151823 registros y 11 campos incluyendo aeropuerto, fecha_hora, llegada_salida, airline_prin, nvuelo_prin, aeropuerto_origen_destino, entre otros para el periodo 2026-02-12 a 2026-02-13.",
+        "@language": "es"
+      },
+      "dct:spatial": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/country/ESP"
+        }
+      ],
+      "dcat:keyword": [
+        {
+          "@value": "aeropuertos",
+          "@language": "es"
+        },
+        {
+          "@value": "slots",
+          "@language": "es"
+        },
+        {
+          "@value": "vuelos",
+          "@language": "es"
+        },
+        {
+          "@value": "aerolíneas",
+          "@language": "es"
+        },
+        {
+          "@value": "transporte aéreo",
+          "@language": "es"
+        }
+      ],
+      "dcat:landingPage": [
+        {
+          "@id": "https://example.org/datasets/aecfa-slots-nap"
+        }
+      ],
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/SPA"
+        }
+      ],
+      "dct:modified": {
+        "@value": "2026-05-31T08:08:35.154531+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:publisher": {
+        "@id": "urn:org:aecfa"
+      },
+      "dct:issued": {
+        "@value": "2026-05-31T08:08:35.154531+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:temporal": [
+        {
+          "@type": "dct:PeriodOfTime",
+          "dcat:startDate": {
+            "@value": "2026-02-12",
+            "@type": "xsd:date"
+          },
+          "dcat:endDate": {
+            "@value": "2026-02-13",
+            "@type": "xsd:date"
+          }
+        }
+      ],
+      "dcat:theme": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/data-theme/TRAN"
+        }
+      ],
+      "dct:type": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/dataset-type/DATASET"
+        }
+      ]
+    },
+    {
+      "@id": "urn:dataset:aecfa-slots#distribution",
+      "@type": "dcat:Distribution",
+      "dcat:accessURL": {
+        "@id": "https://example.org/datasets/aecfa-slots-nap"
+      },
+      "dcat:byteSize": 7893908,
+      "spdx:checksum": {
+        "@id": "urn:dataset:aecfa-slots#checksum-sha256"
+      },
+      "dct:title": {
+        "@value": "aecfa-slots-nap.txt"
+      },
+      "dct:description": {
+        "@value": "Distribución en formato TXT con 7893908 bytes y 151823 registros.",
+        "@language": "es"
+      },
+      "dcat:downloadURL": [
+        {
+          "@id": "https://example.org/datasets/aecfa-slots-nap"
+        }
+      ],
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/TXT"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/text/plain"
+      },
+      "dct:issued": {
+        "@value": "2026-05-31T08:08:35.154531+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:modified": {
+        "@value": "2026-05-31T08:08:35.154531+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/SPA"
+        }
+      ]
+    },
+    {
+      "@id": "urn:record:aecfa-slots",
+      "@type": "dcat:CatalogRecord",
+      "foaf:primaryTopic": {
+        "@id": "urn:dataset:aecfa-slots"
+      },
+      "dct:title": {
+        "@value": "Registro DCAT-AP del dataset AECFA slots — dataset NAP y snapshot TXT",
+        "@language": "es"
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://semiceu.github.io/DCAT-AP/releases/3.0.1/"
+        }
+      ],
+      "dct:issued": {
+        "@value": "2026-05-31T08:08:35.154531+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:modified": {
+        "@value": "2026-05-31T08:08:35.154531+00:00",
+        "@type": "xsd:dateTime"
+      }
+    }
+  ]
+}

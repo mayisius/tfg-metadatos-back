@@ -1,0 +1,257 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "urn:catalog:copernicus-cds",
+      "@type": "dcat:Catalog",
+      "dct:title": {
+        "@value": "Copernicus Climate Data Store Catalogue",
+        "@language": "es"
+      },
+      "dct:description": {
+        "@value": "Catalogue entry for datasets published through the Copernicus Climate Data Store and described using DCAT-AP 3.0.1.",
+        "@language": "es"
+      },
+      "dct:publisher": {
+        "@id": "urn:org:copernicus-c3s"
+      },
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/SPA"
+        }
+      ],
+      "foaf:homepage": {
+        "@id": "https://cds.climate.copernicus.eu/"
+      },
+      "dcat:themeTaxonomy": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/data-theme"
+        }
+      ],
+      "dcat:dataset": [
+        {
+          "@id": "urn:dataset:copernicus-era5-single-levels-u10-v10-hourly-global-subset-v1"
+        }
+      ],
+      "dcat:record": [
+        {
+          "@id": "urn:record:copernicus-era5-single-levels-u10-v10-hourly-global-subset-v1"
+        }
+      ]
+    },
+    {
+      "@id": "urn:org:copernicus-c3s",
+      "@type": "foaf:Agent",
+      "foaf:name": {
+        "@value": "Copernicus Climate Change Service (C3S)",
+        "@language": "es"
+      },
+      "foaf:homepage": {
+        "@id": "https://cds.climate.copernicus.eu/"
+      }
+    },
+    {
+      "@id": "urn:org:ecmwf",
+      "@type": "foaf:Agent",
+      "foaf:name": {
+        "@value": "European Centre for Medium-Range Weather Forecasts",
+        "@language": "es"
+      },
+      "foaf:homepage": {
+        "@id": "https://www.ecmwf.int/"
+      }
+    },
+    {
+      "@id": "urn:dataset:copernicus-era5-single-levels-u10-v10-hourly-global-subset-v1#checksum-sha256",
+      "@type": "spdx:Checksum",
+      "spdx:algorithm": {
+        "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+      },
+      "spdx:checksumValue": {
+        "@value": "48d67646d695a626dc311bf2f9e0b03a00749d844716d5887057294e09a30ba1"
+      }
+    },
+    {
+      "@id": "urn:dataset:copernicus-era5-single-levels-u10-v10-hourly-global-subset-v1",
+      "@type": "dcat:Dataset",
+      "dct:accessRights": {
+        "@id": "http://publications.europa.eu/resource/authority/access-right/RESTRICTED"
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://cfconventions.org/Data/cf-conventions/cf-conventions-1.7/cf-conventions.html"
+        }
+      ],
+      "dct:creator": [
+        {
+          "@id": "urn:org:ecmwf"
+        }
+      ],
+      "dcat:distribution": [
+        {
+          "@id": "urn:distribution:copernicus-era5-single-levels-u10-v10-hourly-global-subset-v1:netcdf"
+        }
+      ],
+      "dct:identifier": "copernicus.era5.single-levels.wind-wave.hourly.v1.nc",
+      "dct:title": {
+        "@value": "Subconjunto de ERA5 hourly data on single levels para componentes u/v del viento a 10 m",
+        "@language": "es"
+      },
+      "dct:description": {
+        "@value": "Dataset climático de Copernicus Climate Data Store en formato NC y 6 campos incluyendo time, latitude, longitude, u, v, ssh.",
+        "@language": "es"
+      },
+      "dcat:keyword": [
+        {
+          "@value": "NetCDF",
+          "@language": "es"
+        },
+        {
+          "@value": "oceanografía",
+          "@language": "es"
+        },
+        {
+          "@value": "temperatura",
+          "@language": "es"
+        },
+        {
+          "@value": "salinidad",
+          "@language": "es"
+        },
+        {
+          "@value": "nivel del mar",
+          "@language": "es"
+        },
+        {
+          "@value": "Copernicus",
+          "@language": "es"
+        },
+        {
+          "@value": "C3S",
+          "@language": "es"
+        },
+        {
+          "@value": "ERA5",
+          "@language": "es"
+        }
+      ],
+      "dcat:landingPage": [
+        {
+          "@id": "https://example.org/datasets/copernicus-era5-single-levels-wind-wave-hourly"
+        }
+      ],
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/ENG"
+        }
+      ],
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dct:modified": {
+        "@value": "2026-05-31T11:14:48.186991+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:publisher": {
+        "@id": "urn:org:copernicus-c3s"
+      },
+      "dct:issued": {
+        "@value": "2026-05-31T11:14:48.189827+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:source": {
+        "@id": "https://cds.climate.copernicus.eu/"
+      },
+      "dcat:theme": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/data-theme/ENVI"
+        }
+      ],
+      "dct:type": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/dataset-type/DATASET"
+        }
+      ]
+    },
+    {
+      "@id": "urn:distribution:copernicus-era5-single-levels-u10-v10-hourly-global-subset-v1:netcdf",
+      "@type": "dcat:Distribution",
+      "dcat:accessURL": {
+        "@id": "https://example.org/datasets/copernicus-era5-single-levels-wind-wave-hourly"
+      },
+      "dcat:byteSize": 293600128,
+      "spdx:checksum": {
+        "@id": "urn:dataset:copernicus-era5-single-levels-u10-v10-hourly-global-subset-v1#checksum-sha256"
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://cfconventions.org/Data/cf-conventions/cf-conventions-1.7/cf-conventions.html"
+        }
+      ],
+      "dct:title": {
+        "@value": "copernicus.era5.single-levels.wind-wave.hourly.v1.nc"
+      },
+      "dct:description": {
+        "@value": "Distribución en formato NC con 293600128 bytes.",
+        "@language": "es"
+      },
+      "dcat:downloadURL": [
+        {
+          "@id": "https://example.org/datasets/copernicus-era5-single-levels-wind-wave-hourly"
+        }
+      ],
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/NETCDF"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/x-netcdf"
+      },
+      "dct:issued": {
+        "@value": "2026-05-31T11:14:48.189827+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:modified": {
+        "@value": "2026-05-31T11:14:48.186991+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/ENG"
+        }
+      ]
+    },
+    {
+      "@id": "urn:record:copernicus-era5-single-levels-u10-v10-hourly-global-subset-v1",
+      "@type": "dcat:CatalogRecord",
+      "foaf:primaryTopic": {
+        "@id": "urn:dataset:copernicus-era5-single-levels-u10-v10-hourly-global-subset-v1"
+      },
+      "dct:title": {
+        "@value": "Registro DCAT-AP del dataset Subconjunto de ERA5 hourly data on single levels para componentes u/v del viento a 10 m",
+        "@language": "es"
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://semiceu.github.io/DCAT-AP/releases/3.0.1/"
+        }
+      ],
+      "dct:issued": {
+        "@value": "2026-05-31T11:14:48.189827+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:modified": {
+        "@value": "2026-05-31T11:14:48.186991+00:00",
+        "@type": "xsd:dateTime"
+      }
+    }
+  ]
+}

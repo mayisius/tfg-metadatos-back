@@ -1,0 +1,307 @@
+{
+  "access_rights": {
+    "name": "Access rights",
+    "uri": "http://publications.europa.eu/resource/authority/access-right",
+    "usage": "Access restrictions applied to a dataset or data service.",
+    "properties": [
+      "DCATDataset.access_rights",
+      "DCATDataService.access_rights"
+    ],
+    "notes": "EU Publications Office access-right authority table.",
+    "values": {
+      "PUBLIC": "http://publications.europa.eu/resource/authority/access-right/PUBLIC",
+      "RESTRICTED": "http://publications.europa.eu/resource/authority/access-right/RESTRICTED",
+      "NON_PUBLIC": "http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"
+    }
+  },
+  "media_type": {
+    "name": "IANA Media Types",
+    "uri": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+    "usage": "Media type used by a distribution.",
+    "requirement": "MUST",
+    "properties": [
+      "DCATDistribution.media_type"
+    ],
+    "notes": "External IANA registry. Values are not copied into this project because the registry is large and changes over time.",
+    "values": {}
+  },
+  "frequency": {
+    "name": "Frequency Named Authority List",
+    "uri": "http://publications.europa.eu/resource/authority/frequency",
+    "usage": "Accrual periodicity for datasets and dataset series.",
+    "requirement": "MUST",
+    "properties": [
+      "DCATDataset.frequency",
+      "DCATDatasetSeries.frequency"
+    ],
+    "notes": "EU Publications Office frequency authority table.",
+    "values": {}
+  },
+  "file_type": {
+    "name": "File Type Named Authority List",
+    "uri": "http://publications.europa.eu/resource/authority/file-type",
+    "usage": "Format used by a distribution or data service.",
+    "requirement": "MUST",
+    "properties": [
+      "DCATDistribution.format",
+      "DCATDataService.formats"
+    ],
+    "notes": "EU Publications Office file-type authority table.",
+    "values": {}
+  },
+  "language": {
+    "name": "Languages Named Authority List",
+    "uri": "http://publications.europa.eu/resource/authority/language",
+    "usage": "Language used in catalogue, dataset, catalogue record or distribution metadata.",
+    "requirement": "MUST",
+    "properties": [
+      "DCATCatalog.language",
+      "DCATDataset.language",
+      "DCATCatalogRecord.language",
+      "DCATDistribution.language"
+    ],
+    "notes": "EU Publications Office language authority table.",
+    "values": {}
+  },
+  "agent_type": {
+    "name": "Agent type",
+    "uri": "http://publications.europa.eu/resource/authority/corporate-body-classification",
+    "usage": "Classification of organizations, institutions and other agents.",
+    "properties": [
+      "FOAFAgent.agent_type"
+    ],
+    "requirement": "ADDITIONAL",
+    "notes": "Collected project values from the EU corporate-body-classification authority table. DCAT-AP also recommends the ADMS publisher type vocabulary for FOAFAgent.agent_type.",
+    "values": {
+      "COMPANY": "http://publications.europa.eu/resource/authority/corporate-body-classification/COMPANY",
+      "EUROPEAN_INSTITUTION": "http://publications.europa.eu/resource/authority/corporate-body-classification/EU_INSTITUTION",
+      "INTERNATIONAL_ORGANISATION": "http://publications.europa.eu/resource/authority/corporate-body-classification/INT_ORG",
+      "LOCAL_AUTHORITY": "http://publications.europa.eu/resource/authority/corporate-body-classification/LA",
+      "NATIONAL_AUTHORITY": "http://publications.europa.eu/resource/authority/corporate-body-classification/NA",
+      "REGIONAL_AUTHORITY": "http://publications.europa.eu/resource/authority/corporate-body-classification/RA"
+    }
+  },
+  "agent_publisher_type": {
+    "name": "ADMS publisher type",
+    "uri": "https://purl.org/adms/publishertype/1.0",
+    "usage": "Recommended publisher type for agents.",
+    "requirement": "RECOMMENDED",
+    "properties": [
+      "FOAFAgent.agent_type"
+    ],
+    "notes": "ADMS publisher type vocabulary.",
+    "values": {}
+  },
+  "catalogue_record_status": {
+    "name": "Catalogue record status",
+    "uri": "http://purl.org/adms/status",
+    "usage": "Lifecycle status of a catalogue record.",
+    "properties": [
+      "DCATCatalogRecord.change_type"
+    ],
+    "notes": "ADMS status vocabulary.",
+    "values": {
+      "COMPLETED": "http://purl.org/adms/status/Completed",
+      "DEPRECATED": "http://purl.org/adms/status/Deprecated",
+      "UNDER_DEVELOPMENT": "http://purl.org/adms/status/UnderDevelopment",
+      "WITHDRAWN": "http://purl.org/adms/status/Withdrawn"
+    }
+  },
+  "checksum_algorithm": {
+    "name": "Checksum algorithm",
+    "uri": "http://spdx.org/rdf/terms",
+    "usage": "Algorithm used to compute a checksum.",
+    "properties": [
+      "DCATChecksum.algorithm"
+    ],
+    "notes": "SPDX checksum algorithm identifiers.",
+    "values": {
+      "MD5": "http://spdx.org/rdf/terms#checksumAlgorithm_md5",
+      "SHA1": "http://spdx.org/rdf/terms#checksumAlgorithm_sha1",
+      "SHA224": "http://spdx.org/rdf/terms#checksumAlgorithm_sha224",
+      "SHA256": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256",
+      "SHA384": "http://spdx.org/rdf/terms#checksumAlgorithm_sha384",
+      "SHA512": "http://spdx.org/rdf/terms#checksumAlgorithm_sha512"
+    }
+  },
+  "dataset_theme": {
+    "name": "Dataset theme",
+    "uri": "http://publications.europa.eu/resource/authority/data-theme",
+    "usage": "High-level category used to classify datasets, catalogues or data services.",
+    "properties": [
+      "DCATDataset.themes",
+      "DCATCatalog.themes",
+      "DCATDataService.themes"
+    ],
+    "notes": "EU Publications Office data-theme authority table.",
+    "requirement": "AT_LEAST_ONE",
+    "values": {
+      "AGRICULTURE_FISHERIES_FORESTRY_AND_FOOD": "http://publications.europa.eu/resource/authority/data-theme/AGRI",
+      "ECONOMY_AND_FINANCE": "http://publications.europa.eu/resource/authority/data-theme/ECON",
+      "EDUCATION_CULTURE_AND_SPORT": "http://publications.europa.eu/resource/authority/data-theme/EDUC",
+      "ENERGY": "http://publications.europa.eu/resource/authority/data-theme/ENER",
+      "ENVIRONMENT": "http://publications.europa.eu/resource/authority/data-theme/ENVI",
+      "GOVERNMENT_AND_PUBLIC_SECTOR": "http://publications.europa.eu/resource/authority/data-theme/GOVE",
+      "HEALTH": "http://publications.europa.eu/resource/authority/data-theme/HEAL",
+      "INTERNATIONAL_ISSUES": "http://publications.europa.eu/resource/authority/data-theme/INTR",
+      "JUSTICE_LEGAL_SYSTEM_AND_PUBLIC_SAFETY": "http://publications.europa.eu/resource/authority/data-theme/JUST",
+      "REGIONS_AND_CITIES": "http://publications.europa.eu/resource/authority/data-theme/REGI",
+      "POPULATION_AND_SOCIETY": "http://publications.europa.eu/resource/authority/data-theme/SOCI",
+      "SCIENCE_AND_TECHNOLOGY": "http://publications.europa.eu/resource/authority/data-theme/TECH",
+      "TRANSPORT": "http://publications.europa.eu/resource/authority/data-theme/TRAN",
+      "AGRI": "http://publications.europa.eu/resource/authority/data-theme/AGRI",
+      "ECON": "http://publications.europa.eu/resource/authority/data-theme/ECON",
+      "EDUC": "http://publications.europa.eu/resource/authority/data-theme/EDUC",
+      "ENER": "http://publications.europa.eu/resource/authority/data-theme/ENER",
+      "ENVI": "http://publications.europa.eu/resource/authority/data-theme/ENVI",
+      "GOVE": "http://publications.europa.eu/resource/authority/data-theme/GOVE",
+      "HEAL": "http://publications.europa.eu/resource/authority/data-theme/HEAL",
+      "INTR": "http://publications.europa.eu/resource/authority/data-theme/INTR",
+      "JUST": "http://publications.europa.eu/resource/authority/data-theme/JUST",
+      "REGI": "http://publications.europa.eu/resource/authority/data-theme/REGI",
+      "SOCI": "http://publications.europa.eu/resource/authority/data-theme/SOCI",
+      "TECH": "http://publications.europa.eu/resource/authority/data-theme/TECH",
+      "TRAN": "http://publications.europa.eu/resource/authority/data-theme/TRAN"
+    }
+  },
+  "licence_type": {
+    "name": "ADMS licence type",
+    "uri": "https://purl.org/adms/licencetype/1.0",
+    "usage": "Recommended type for licence documents.",
+    "requirement": "RECOMMENDED",
+    "properties": [
+      "DCATLicenceDocument.licence_type"
+    ],
+    "notes": "ADMS licence type vocabulary.",
+    "values": {}
+  },
+  "distribution_availability": {
+    "name": "Distribution availability",
+    "uri": "http://publications.europa.eu/resource/authority/planned-availability",
+    "usage": "Expected availability level of a distribution.",
+    "properties": [
+      "DCATDistribution.availability"
+    ],
+    "notes": "EU Publications Office planned-availability authority table.",
+    "requirement": "MUST",
+    "values": {
+      "AVAILABLE": "http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE",
+      "EXPERIMENTAL": "http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL",
+      "STABLE": "http://publications.europa.eu/resource/authority/planned-availability/STABLE",
+      "TEMPORARY": "http://publications.europa.eu/resource/authority/planned-availability/TEMPORARY"
+    }
+  },
+  "distribution_status": {
+    "name": "Distribution status",
+    "uri": "http://publications.europa.eu/resource/authority/distribution-status",
+    "usage": "Lifecycle status of a distribution.",
+    "requirement": "MUST",
+    "properties": [
+      "DCATDistribution.status"
+    ],
+    "notes": "EU Publications Office distribution-status authority table.",
+    "values": {
+      "COMPLETED": "http://publications.europa.eu/resource/authority/distribution-status/COMPLETED",
+      "DEPRECATED": "http://publications.europa.eu/resource/authority/distribution-status/DEPRECATED"
+    }
+  },
+  "compression_format": {
+    "name": "IANA Media Types",
+    "uri": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+    "usage": "Compression format used by a distribution.",
+    "requirement": "MUST",
+    "properties": [
+      "DCATDistribution.compress_format"
+    ],
+    "notes": "External IANA registry. Values are not copied into this project because the registry is large and changes over time.",
+    "values": {}
+  },
+  "packaging_format": {
+    "name": "IANA Media Types",
+    "uri": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+    "usage": "Packaging format used by a distribution.",
+    "requirement": "MUST",
+    "properties": [
+      "DCATDistribution.packaging_format"
+    ],
+    "notes": "External IANA registry. Values are not copied into this project because the registry is large and changes over time.",
+    "values": {}
+  },
+  "publisher": {
+    "name": "Corporate bodies Named Authority List",
+    "uri": "http://publications.europa.eu/resource/authority/corporate-body",
+    "usage": "Publisher for catalogues, datasets, dataset series and data services.",
+    "requirement": "MAY",
+    "properties": [
+      "DCATCatalog.publisher",
+      "DCATDataset.publisher",
+      "DCATDatasetSeries.publisher",
+      "DCATDataService.publisher"
+    ],
+    "notes": "EU Publications Office corporate bodies NAL. DCAT-AP says it must be used for European institutions and a small set of international organisations; other organisations may use national, regional or local vocabularies.",
+    "values": {}
+  },
+  "spatial_continent": {
+    "name": "Continents Named Authority List",
+    "uri": "http://publications.europa.eu/resource/authority/continent",
+    "usage": "Spatial coverage for catalogues, datasets and dataset series.",
+    "requirement": "MAY",
+    "properties": [
+      "DCATCatalog.spatial",
+      "DCATDataset.spatial",
+      "DCATDatasetSeries.spatial"
+    ],
+    "notes": "EU Publications Office continents NAL.",
+    "values": {}
+  },
+  "spatial_country": {
+    "name": "Countries Named Authority List",
+    "uri": "http://publications.europa.eu/resource/authority/country",
+    "usage": "Spatial coverage for catalogues, datasets and dataset series.",
+    "requirement": "MAY",
+    "properties": [
+      "DCATCatalog.spatial",
+      "DCATDataset.spatial",
+      "DCATDatasetSeries.spatial"
+    ],
+    "notes": "EU Publications Office countries NAL.",
+    "values": {}
+  },
+  "spatial_place": {
+    "name": "Places Named Authority List",
+    "uri": "http://publications.europa.eu/resource/authority/place",
+    "usage": "Spatial coverage for catalogues, datasets and dataset series.",
+    "requirement": "MAY",
+    "properties": [
+      "DCATCatalog.spatial",
+      "DCATDataset.spatial",
+      "DCATDatasetSeries.spatial"
+    ],
+    "notes": "EU Publications Office places NAL.",
+    "values": {}
+  },
+  "spatial_geonames": {
+    "name": "GeoNames",
+    "uri": "https://sws.geonames.org/",
+    "usage": "Spatial coverage when the location is not present in the EU Named Authority Lists.",
+    "requirement": "MAY",
+    "properties": [
+      "DCATCatalog.spatial",
+      "DCATDataset.spatial",
+      "DCATDatasetSeries.spatial"
+    ],
+    "notes": "DCAT-AP allows GeoNames URIs when a particular location is not in the EU NALs.",
+    "values": {}
+  },
+  "dataset_type": {
+    "name": "Dataset-type authority table",
+    "uri": "http://publications.europa.eu/resource/authority/dataset-type",
+    "usage": "Type used to categorise datasets.",
+    "requirement": "MAY",
+    "properties": [
+      "DCATDataset.dataset_type"
+    ],
+    "notes": "EU Publications Office dataset-type authority table.",
+    "values": {}
+  }
+}

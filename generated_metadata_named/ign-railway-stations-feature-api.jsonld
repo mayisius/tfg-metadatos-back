@@ -1,0 +1,233 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "urn:catalog:ign",
+      "@type": "dcat:Catalog",
+      "dct:title": {
+        "@value": "Catálogo de datos geográficos del Instituto Geográfico Nacional",
+        "@language": "es"
+      },
+      "dct:description": {
+        "@value": "Catálogo de productos y datasets geográficos descritos conforme a DCAT-AP 3.0.1.",
+        "@language": "es"
+      },
+      "dct:publisher": {
+        "@id": "urn:org:ign-cnig"
+      },
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/SPA"
+        }
+      ],
+      "foaf:homepage": {
+        "@id": "https://www.ign.es"
+      },
+      "dcat:themeTaxonomy": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/data-theme"
+        }
+      ],
+      "dcat:dataset": [
+        {
+          "@id": "urn:dataset:ign-red-ferrocarriles-estaciones"
+        }
+      ],
+      "dcat:record": [
+        {
+          "@id": "urn:record:ign-red-ferrocarriles-estaciones"
+        }
+      ]
+    },
+    {
+      "@id": "urn:org:ign-cnig",
+      "@type": "foaf:Agent",
+      "foaf:name": {
+        "@value": "Instituto Geográfico Nacional / Centro Nacional de Información Geográfica",
+        "@language": "es"
+      },
+      "foaf:homepage": {
+        "@id": "https://www.ign.es"
+      }
+    },
+    {
+      "@id": "urn:dataset:ign-red-ferrocarriles-estaciones#checksum-sha256",
+      "@type": "spdx:Checksum",
+      "spdx:algorithm": {
+        "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+      },
+      "spdx:checksumValue": {
+        "@value": "f8bb0f5143782f744ac597562014d98ebda7d0c8c70b93aef80bfd0d8df4bb6e"
+      }
+    },
+    {
+      "@id": "urn:dataset:ign-red-ferrocarriles-estaciones",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": [
+        {
+          "@id": "urn:distribution:ign-red-ferrocarriles-estaciones:json-feature-layer"
+        }
+      ],
+      "dct:identifier": "ign-railway-stations-feature-api.json",
+      "dct:title": {
+        "@value": "Estaciones ferroviarias de la red de transporte de España, extraídas vía ArcGIS item CNIG-IGN",
+        "@language": "es"
+      },
+      "dct:description": {
+        "@value": "Dataset de infraestructura ferroviaria publicado por ADIF en formato JSON con 1000 registros y 12 campos incluyendo nombre, cod_est, OBJECTID, id_estfc, tipo_estfc, tipo_estfd, entre otros.",
+        "@language": "es"
+      },
+      "dct:spatial": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/country/ESP"
+        }
+      ],
+      "dcat:keyword": [
+        {
+          "@value": "ADIF",
+          "@language": "es"
+        },
+        {
+          "@value": "ferrocarril",
+          "@language": "es"
+        },
+        {
+          "@value": "red ferroviaria",
+          "@language": "es"
+        },
+        {
+          "@value": "transporte",
+          "@language": "es"
+        },
+        {
+          "@value": "IGN",
+          "@language": "es"
+        },
+        {
+          "@value": "cartografía",
+          "@language": "es"
+        },
+        {
+          "@value": "estaciones ferroviarias",
+          "@language": "es"
+        },
+        {
+          "@value": "transporte ferroviario",
+          "@language": "es"
+        }
+      ],
+      "dcat:landingPage": [
+        {
+          "@id": "https://example.org/datasets/ign-railway-stations-feature-api"
+        }
+      ],
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/SPA"
+        }
+      ],
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dct:modified": {
+        "@value": "2026-05-31T08:08:35.202302+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:publisher": {
+        "@id": "urn:org:ign-cnig"
+      },
+      "dct:issued": {
+        "@value": "2026-05-31T08:08:35.202302+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:source": {
+        "@id": "https://www.adif.es"
+      },
+      "dcat:theme": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/data-theme/TRAN"
+        }
+      ],
+      "dct:type": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/dataset-type/DATASET"
+        }
+      ]
+    },
+    {
+      "@id": "urn:distribution:ign-red-ferrocarriles-estaciones:json-feature-layer",
+      "@type": "dcat:Distribution",
+      "dcat:accessURL": {
+        "@id": "https://example.org/datasets/ign-railway-stations-feature-api"
+      },
+      "dcat:byteSize": 586914,
+      "spdx:checksum": {
+        "@id": "urn:dataset:ign-red-ferrocarriles-estaciones#checksum-sha256"
+      },
+      "dct:title": {
+        "@value": "ign-railway-stations-feature-api.json"
+      },
+      "dct:description": {
+        "@value": "Distribución en formato JSON con 586914 bytes y 1000 registros.",
+        "@language": "es"
+      },
+      "dcat:downloadURL": [
+        {
+          "@id": "https://example.org/datasets/ign-railway-stations-feature-api"
+        }
+      ],
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/JSON"
+      },
+      "dcat:mediaType": {
+        "@id": "https://www.iana.org/assignments/media-types/application/json"
+      },
+      "dct:issued": {
+        "@value": "2026-05-31T08:08:35.202302+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:modified": {
+        "@value": "2026-05-31T08:08:35.202302+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "dct:language": [
+        {
+          "@id": "http://publications.europa.eu/resource/authority/language/SPA"
+        }
+      ]
+    },
+    {
+      "@id": "urn:record:ign-red-ferrocarriles-estaciones",
+      "@type": "dcat:CatalogRecord",
+      "foaf:primaryTopic": {
+        "@id": "urn:dataset:ign-red-ferrocarriles-estaciones"
+      },
+      "dct:title": {
+        "@value": "Registro DCAT-AP del dataset Estaciones ferroviarias de la red de transporte de España, extraídas vía ArcGIS item CNIG-IGN",
+        "@language": "es"
+      },
+      "dct:conformsTo": [
+        {
+          "@id": "https://semiceu.github.io/DCAT-AP/releases/3.0.1/"
+        }
+      ],
+      "dct:issued": {
+        "@value": "2026-05-31T08:08:35.202302+00:00",
+        "@type": "xsd:dateTime"
+      },
+      "dct:modified": {
+        "@value": "2026-05-31T08:08:35.202302+00:00",
+        "@type": "xsd:dateTime"
+      }
+    }
+  ]
+}

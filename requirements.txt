@@ -1,0 +1,4 @@
+# contenido nuevo respecto al de pilar: las dos librerías que necesita la API
+
+fastapi
+uvicorn
